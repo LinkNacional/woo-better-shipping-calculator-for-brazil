@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Fired during plugin deactivation
  *
- * @link       https://linknacional.com.br
+ * @link       https://www.linknacional.com
  * @since      1.0.0
  *
  * @package    WcBetterShippingCalculatorForBrazil

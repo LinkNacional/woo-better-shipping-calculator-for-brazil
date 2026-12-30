@@ -8,17 +8,17 @@
  * registers the activation and deactivation functions, and defines a function
  * that starts the plugin.
  *
- * @link              https://linknacional.com.br
+ * @link              https://www.linknacional.com
  * @since             1.0.0
  * @package           WcBetterShippingCalculatorForBrazil
  *
  * @wordpress-plugin
  * Plugin Name:       Campos Checkout Brasileiro para WooCommerce
- * Plugin URI:        https://www.linknacional.com.br/wordpress
+ * Plugin URI:        https://www.linknacional.com/wordpress
  * Description:       Brazilian checkout fields (CPF/CNPJ, address number, neighborhood and phone) with automatic CEP address pre-filling for WooCommerce.
  * Version:           5.3.0
  * Author:            Link Nacional
- * Author URI:        https://linknacional.com.br/
+ * Author URI:        https://www.linknacional.com/
  * Requires PHP:      8.2
  * Requires at least: 5.0
  * License:           GPLv2 or later

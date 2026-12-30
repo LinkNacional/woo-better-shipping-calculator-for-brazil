@@ -24,7 +24,7 @@ use Automattic\WooCommerce\StoreApi\Schemas\V1\CartSchema;
  * A class definition that includes attributes and functions used across both the
  * public-facing side of the site and the admin area.
  *
- * @link       https://linknacional.com.br
+ * @link       https://www.linknacional.com
  * @since      1.0.0
  *
  * @package    WcBetterShippingCalculatorForBrazil
@@ -424,7 +424,7 @@ class WcBetterShippingCalculatorForBrazil
                     </p>
                     
                     <p style="font-size: 14px;">
-                        Aproveite também o novo recurso de frete grátis por valor, agora integrado aos métodos de entrega do WooCommerce. Precisa de Suporte WordPress? Entre no Grupo do <a href="https://www.linknacional.com.br/assets/whatsapp-grupo-wordpress" target="_blank" rel="noopener noreferrer">WhatsApp</a> ou <a href="https://t.me/wpprobr" target="_blank" rel="noopener noreferrer">Telegram</a>.
+                        Aproveite também o novo recurso de frete grátis por valor, agora integrado aos métodos de entrega do WooCommerce. Precisa de Suporte WordPress? Entre no Grupo do <a href="https://www.linknacional.com/assets/whatsapp-grupo-wordpress" target="_blank" rel="noopener noreferrer">WhatsApp</a> ou <a href="https://t.me/wpprobr" target="_blank" rel="noopener noreferrer">Telegram</a>.
                     </p>
 
                     <div style="display: flex; gap: 12px; margin-top: 15px; flex-wrap: wrap;">

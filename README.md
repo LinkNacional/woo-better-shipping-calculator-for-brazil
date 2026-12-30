@@ -5,7 +5,7 @@
 # Campos Checkout Brasileiro para WooCommerce
 
 * Contribuidores: LinkNacional, luizbills
-* Link para doações: [LinkNacional](https://www.linknacional.com.br/)
+* Link para doações: [LinkNacional](https://www.linknacional.com/)
 * Tags: woocommerce, checkout, CPF, CNPJ, CEP
 * Testado até: 7.1
 * Requer PHP: 8.2
@@ -75,4 +75,4 @@ Saiba mais sobre a versão PRO [aqui](#).
 
 Possui dúvidas? Deseja dar um feedback sobre o que achou do plugin ou compartilhar novas ideias? Entre em contato conosco:
 
-[Atendimento LinkNacional](https://www.linknacional.com.br/atendimento/)
+[Atendimento LinkNacional](https://www.linknacional.com/atendimento/)

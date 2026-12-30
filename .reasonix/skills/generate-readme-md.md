@@ -35,7 +35,7 @@ Estrutura obrigatória (GitHub Flavored Markdown):
 # [Plugin Name]
 
 * Contribuidores: [do readme.txt]
-* Link para doações: [LinkNacional](https://www.linknacional.com.br/)
+* Link para doações: [LinkNacional](https://www.linknacional.com/)
 * Tags: [do readme.txt]
 * Testado até: [do readme.txt]
 * Requer PHP: [do readme.txt]
@@ -66,7 +66,7 @@ Estrutura obrigatória (GitHub Flavored Markdown):
 ## Contato:
 Possui dúvidas? Deseja dar um feedback sobre o que achou do plugin ou compartilhar novas ideias? Entre em contato conosco:
 
-[Atendimento LinkNacional](https://www.linknacional.com.br/atendimento/)
+[Atendimento LinkNacional](https://www.linknacional.com/atendimento/)
 ```
 
 ### 4. Regras

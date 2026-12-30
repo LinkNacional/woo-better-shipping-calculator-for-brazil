@@ -35,7 +35,7 @@ class WcBetterShippingCalculatorForBrazilAdminProGate
      * Pode ser trocada por filtro (`wc_better_shipping_calculator_pro_upgrade_url`)
      * ou pela constante `WC_BETTER_SHIPPING_CALCULATOR_PRO_UPGRADE_URL`.
      */
-    public const UPGRADE_URL = 'https://www.linknacional.com.br/wordpress/woocommerce/checkout-brasileiro/';
+    public const UPGRADE_URL = 'https://www.linknacional.com/wordpress/woocommerce/checkout-brasileiro/';
 
     /**
      * Preço de entrada da licença (piso da faixa inicial).

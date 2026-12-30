@@ -121,7 +121,7 @@ final class Billing
             /** API de cobrança, sem barra no final. */
             'api_url' => rtrim($api_url, '/'),
             /** Texto de apoio do rodapé do pop-up. */
-            'support_url' => 'https://www.linknacional.com.br/wordpress/woocommerce/checkout-brasileiro/',
+            'support_url' => 'https://www.linknacional.com/wordpress/woocommerce/checkout-brasileiro/',
         );
     }
 

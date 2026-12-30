@@ -71,7 +71,7 @@ Use como gabarito o modelo abaixo. Extraia os campos fixos do `README.txt` (Cont
 # {PLUGIN_NAME}
 
 * Contribuidores: {CONTRIBUTORS}
-* Link para doações: [LinkNacional](https://www.linknacional.com.br/)
+* Link para doações: [LinkNacional](https://www.linknacional.com/)
 * Tags: {TAGS}
 * Testado até: {TESTED_UP}
 * Requer PHP: {PHP}

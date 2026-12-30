@@ -36,8 +36,8 @@ msgstr "Campos Checkout Brasileiro para WooCommerce"
 
 #. Plugin URI of the plugin
 #: wc-better-shipping-calculator-for-brazil.php
-msgid "https://www.linknacional.com.br/wordpress"
-msgstr "https://www.linknacional.com.br/wordpress"
+msgid "https://www.linknacional.com/wordpress"
+msgstr "https://www.linknacional.com/wordpress"
 
 #. Description of the plugin
 #: wc-better-shipping-calculator-for-brazil.php
@@ -51,8 +51,8 @@ msgstr "Link Nacional"
 
 #. Author URI of the plugin
 #: wc-better-shipping-calculator-for-brazil.php
-msgid "https://linknacional.com.br/"
-msgstr "https://linknacional.com.br/"
+msgid "https://www.linknacional.com/"
+msgstr "https://www.linknacional.com/"
 
 #: Admin/partials/WcBetterShippingCalculatorForBrazilCheckoutSettings.php:17
 msgid "Campos Brasileiros"
