@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function () {
             <p>
                 <strong>Próximas funcionalidades:</strong> Gerador de etiqueta, Shortcode cálculo de CEP, Ratreio de pedido e muitos mais. <a href="https://github.com/LinkNacional/woo-better-shipping-calculator-for-brazil/issues/new">Participe envie sua sugestão</a>.<br>
                 Quer conhecer mais sobre nossos plugins? Suporte WordPress 24h:
-                <a href="https://www.linknacional.com.br/wordpress" target="_blank">Link Nacional</a>
+                <a href="https://www.linknacional.com/wordpress" target="_blank">Link Nacional</a>
                 | Avalie nosso plugin
                 <a href="https://br.wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/#reviews" target="_blank">★★★★★</a>.
             </p>

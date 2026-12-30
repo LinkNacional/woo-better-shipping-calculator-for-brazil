@@ -34,7 +34,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: wc-better-shipping-calculator-for-brazil.php
-msgid "https://www.linknacional.com.br/wordpress"
+msgid "https://www.linknacional.com/wordpress"
 msgstr ""
 
 #. Description of the plugin
@@ -49,7 +49,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: wc-better-shipping-calculator-for-brazil.php
-msgid "https://linknacional.com.br/"
+msgid "https://www.linknacional.com/"
 msgstr ""
 
 #: Admin/partials/WcBetterShippingCalculatorForBrazilCheckoutSettings.php:15

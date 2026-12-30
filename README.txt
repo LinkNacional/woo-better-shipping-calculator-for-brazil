@@ -13,11 +13,11 @@ Brazilian checkout fields: CPF/CNPJ, address number, neighborhood and phone, wit
 
 == Description ==
 
-Complete [Brazilian checkout](https://www.linknacional.com.br/wordpress/woocommerce/checkout-brasileiro/) fields designed specifically for Brazilian Market on [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/) stores in Brazil, making it easier and significantly improving the data entry flow on the checkout pages.
+Complete [Brazilian checkout](https://www.linknacional.com/wordpress/woocommerce/checkout-brasileiro/) fields designed specifically for Brazilian Market on [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/) stores in Brazil, making it easier and significantly improving the data entry flow on the checkout pages.
 
 This version includes **full compatibility with Shortcodes and Gutenberg themes**, allowing you to use the Brazilian checkout fields anywhere on your site with maximum flexibility.
 
-This [WordPress](https://www.linknacional.com.br/wordpress/) plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts.
+This [WordPress](https://www.linknacional.com/wordpress/) plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts.
 
 > **Note:** The shipping calculator features have moved to a dedicated plugin: [Shipping Simulator for WooCommerce](/plugins/shipping-simulator-for-woocommerce/).
 
@@ -30,7 +30,7 @@ We have expanded the plugin capabilities to offer a full checkout solution for t
 This is a major update for store owners who need to issue invoices (Nota Fiscal). The plugin is now fully compatible with other payment's plugin for the data standards used by the **Brazilian Market on WooCommerce** plugin by Claudio Sanches.
 
 **Why is this important?**
-1.  **Bling & ERP Integration:** CPF, CNPJ and address data are saved with the standard meta keys (the same ones listed below), so this plugin is **fully compatible with Bling, Tiny** and other ERPs that integrate with [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/). You can issue invoices (NFe) without data errors.
+1.  **Bling & ERP Integration:** CPF, CNPJ and address data are saved with the standard meta keys (the same ones listed below), so this plugin is **fully compatible with Bling, Tiny** and other ERPs that integrate with [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/). You can issue invoices (NFe) without data errors.
 2.  **No double data entry:** the same value feeds the checkout, the order, the customer profile and the invoice app.
 
 ### Key Features & Improvements:
@@ -85,7 +85,7 @@ When you need help, please create a topic in the [Plugin Support Forum](https://
 
 == Installation ==
 
-1.  Access your [WordPress](https://www.linknacional.com.br/wordpress/) admin and go to **Plugins > Add New**.
+1.  Access your [WordPress](https://www.linknacional.com/wordpress/) admin and go to **Plugins > Add New**.
 2.  Search for "Brazilian Checkout Fields for WooCommerce".
 3.  Find the plugin, click "Install Now" and then "Activate".
 4.  Done! No additional configuration is needed, but we recommend visiting the plugin settings.

@@ -22,8 +22,8 @@ msgid "Campos Checkout Brasileiro para WooCommerce"
 msgstr "Campos Checkout Brasileiro para WooCommerce"
 
 #. Found in installation list item.
-msgid "Access your <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> admin and go to <strong>Plugins &gt; Add New</strong>."
-msgstr "Acesse seu <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> admin e vá em <strong>Plugins &gt; Adicionar Novo</strong>."
+msgid "Access your <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> admin and go to <strong>Plugins &gt; Add New</strong>."
+msgstr "Acesse seu <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> admin e vá em <strong>Plugins &gt; Adicionar Novo</strong>."
 
 #. Found in installation list item.
 msgid "Search for \"Brazilian Checkout Fields for WooCommerce\"."
@@ -114,16 +114,16 @@ msgid "Contributions"
 msgstr "Contribuidores"
 
 #. Found in description paragraph.
-msgid "Complete <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/checkout-brasileiro/\">Brazilian checkout</a> fields designed specifically for Brazilian Market on <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> stores in Brazil, making it easier and significantly improving the data entry flow on the checkout pages."
-msgstr "Campos de <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/checkout-brasileiro/\">finalização de compra brasileira</a> completos, projetados especificamente para lojas do Mercado Brasileiro no <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> no Brasil, facilitando e melhorando significativamente o fluxo de inserção de dados nas páginas de finalização de compra."
+msgid "Complete <a href=\"https://www.linknacional.com/wordpress/woocommerce/checkout-brasileiro/\">Brazilian checkout</a> fields designed specifically for Brazilian Market on <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> stores in Brazil, making it easier and significantly improving the data entry flow on the checkout pages."
+msgstr "Campos de <a href=\"https://www.linknacional.com/wordpress/woocommerce/checkout-brasileiro/\">finalização de compra brasileira</a> completos, projetados especificamente para lojas do Mercado Brasileiro no <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> no Brasil, facilitando e melhorando significativamente o fluxo de inserção de dados nas páginas de finalização de compra."
 
 #. Found in description paragraph.
 msgid "This version includes <strong>full compatibility with Shortcodes and Gutenberg themes</strong>, allowing you to use the Brazilian checkout fields anywhere on your site with maximum flexibility."
 msgstr "Esta versão inclui <strong>compatibilidade total com Shortcodes e temas do Gutenberg</strong>, permitindo que você use os campos de finalização de compra do Brasil em qualquer lugar do seu site com máxima flexibilidade."
 
 #. Found in description paragraph.
-msgid "This <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts."
-msgstr "Este <a href=\"https://www.linknacional.com.br/wordpress/\">plugin do WordPress</a> garante uma verificação de endereço mais rápida e uma gestão de formulários mais simples, resultando em uma melhor experiência do usuário e menos carrinhos abandonados."
+msgid "This <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts."
+msgstr "Este <a href=\"https://www.linknacional.com/wordpress/\">plugin do WordPress</a> garante uma verificação de endereço mais rápida e uma gestão de formulários mais simples, resultando em uma melhor experiência do usuário e menos carrinhos abandonados."
 
 #. Found in description paragraph.
 msgid "&gt; <strong>Note:</strong> The shipping calculator features have moved to a dedicated plugin: <a href=\"/plugins/shipping-simulator-for-woocommerce/\">Shipping Simulator for WooCommerce</a>."
@@ -148,11 +148,11 @@ msgstr "Esta é uma grande atualização para lojistas que precisam emitir notas
 #. Found in description paragraph.
 msgid ""
 "<strong>Why is this important?</strong>\n"
-"1.  <strong>Bling &amp; ERP Integration:</strong> CPF, CNPJ and address data are saved with the standard meta keys (the same ones listed below), so this plugin is <strong>fully compatible with Bling, Tiny</strong> and other ERPs that integrate with <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>. You can issue invoices (NFe) without data errors.\n"
+"1.  <strong>Bling &amp; ERP Integration:</strong> CPF, CNPJ and address data are saved with the standard meta keys (the same ones listed below), so this plugin is <strong>fully compatible with Bling, Tiny</strong> and other ERPs that integrate with <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a>. You can issue invoices (NFe) without data errors.\n"
 "2.  <strong>No double data entry:</strong> the same value feeds the checkout, the order, the customer profile and the invoice app."
 msgstr ""
 "<strong>Por que isso é importante?</strong>\n"
-"1.  <strong>Integração Bling &amp; ERP:</strong> os dados de CPF, CNPJ e endereço são salvos com as meta-chaves padrão (as mesmas listadas abaixo), então o plugin é <strong>totalmente compatível com Bling, Tiny</strong> e outros ERPs que integram com o <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>. Você emite notas fiscais (NFe) sem erros de dados.\n"
+"1.  <strong>Integração Bling &amp; ERP:</strong> os dados de CPF, CNPJ e endereço são salvos com as meta-chaves padrão (as mesmas listadas abaixo), então o plugin é <strong>totalmente compatível com Bling, Tiny</strong> e outros ERPs que integram com o <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a>. Você emite notas fiscais (NFe) sem erros de dados.\n"
 "2.  <strong>Sem digitar duas vezes:</strong> o mesmo valor alimenta a finalização de compra, o pedido, o perfil do cliente e o aplicativo de nota fiscal."
 
 #. Found in description header.
