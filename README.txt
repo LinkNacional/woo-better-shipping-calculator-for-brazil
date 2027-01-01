@@ -5,7 +5,7 @@ Tags: cep, checkout, cpf, cnpj, brasil
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 5.2.6
+Stable tag: 5.3.0
 License: GPLv2 or later
 License URI: [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
 
@@ -13,11 +13,11 @@ Brazilian checkout fields: CPF/CNPJ, address number, neighborhood and phone, wit
 
 == Description ==
 
-Complete [Brazilian checkout](https://www.linknacional.com.br/wordpress/woocommerce/checkout-brasileiro/) fields designed specifically for Brazilian Market on [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/) stores in Brazil, making it easier and significantly improving the data entry flow on the checkout pages.
+Complete [Brazilian checkout](https://www.linknacional.com/wordpress/woocommerce/checkout-brasileiro/) fields designed specifically for Brazilian Market on [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/) stores in Brazil, making it easier and significantly improving the data entry flow on the checkout pages.
 
 This version includes **full compatibility with Shortcodes and Gutenberg themes**, allowing you to use the Brazilian checkout fields anywhere on your site with maximum flexibility.
 
-This [WordPress](https://www.linknacional.com.br/wordpress/) plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts.
+This [WordPress](https://www.linknacional.com/wordpress/) plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts.
 
 > **Note:** The shipping calculator features have moved to a dedicated plugin: [Shipping Simulator for WooCommerce](/plugins/shipping-simulator-for-woocommerce/).
 
@@ -30,7 +30,7 @@ We have expanded the plugin capabilities to offer a full checkout solution for t
 This is a major update for store owners who need to issue invoices (Nota Fiscal). The plugin is now fully compatible with other payment's plugin for the data standards used by the **Brazilian Market on WooCommerce** plugin by Claudio Sanches.
 
 **Why is this important?**
-1.  **Bling & ERP Integration:** CPF, CNPJ and address data are saved with the standard meta keys (the same ones listed below), so this plugin is **fully compatible with Bling, Tiny** and other ERPs that integrate with [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/). You can issue invoices (NFe) without data errors.
+1.  **Bling & ERP Integration:** CPF, CNPJ and address data are saved with the standard meta keys (the same ones listed below), so this plugin is **fully compatible with Bling, Tiny** and other ERPs that integrate with [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/). You can issue invoices (NFe) without data errors.
 2.  **No double data entry:** the same value feeds the checkout, the order, the customer profile and the invoice app.
 
 ### Key Features & Improvements:
@@ -83,9 +83,20 @@ When you need help, please create a topic in the [Plugin Support Forum](https://
 * [AntiFraude](/plugins/fraud-and-scam-detection-for-woocommerce/) - Fraud and Scam Detection For WooCommerce
 * [Authentification and OTP for WooCommerce](/plugins/woo-force-authentification-before-checkout/) - OTP and Force customer to log in or register before checkout to increase your conversion rate.
 
+= PRO version =
+
+Upgrade to **Campos Checkout Brasileiro para WooCommerce PRO** for advanced checkout features:
+
+* Delivery scheduling: let customers choose a delivery date and time slot at checkout
+* Block dates and time slots that are already full, with a minimum preparation time before the first available slot
+* Delivery orders panel, listing orders by the delivery date and time slot chosen by the customer
+* Hide the address fields automatically when the customer selects local pickup
+
+Learn more about the PRO version [here](#).
+
 == Installation ==
 
-1.  Access your [WordPress](https://www.linknacional.com.br/wordpress/) admin and go to **Plugins > Add New**.
+1.  Access your [WordPress](https://www.linknacional.com/wordpress/) admin and go to **Plugins > Add New**.
 2.  Search for "Brazilian Checkout Fields for WooCommerce".
 3.  Find the plugin, click "Install Now" and then "Activate".
 4.  Done! No additional configuration is needed, but we recommend visiting the plugin settings.
@@ -125,6 +136,15 @@ If you find any errors or have suggestions, please open an issue in our [GitHub 
 * [International Telephone Input](https://intl-tel-input.com/) - Phone number field with country code.
 
 == Changelog ==
+
+# 5.3.0 - 2026-10-21
+* New: the checkout settings screen is now split into four tabs (Address and Postcode, Documents and Person, Phone and Cellphone, Personal Data) with cards, instead of one long page.
+* New: a sidebar card gathers the support channels (WhatsApp and Telegram) and presents the PRO version highlights.
+* New: the PRO-only blocks (Local Pickup and Delivery Time) now show up on the settings screen together with the Brazilian fields, and become editable once the PRO plugin is active.
+* Tweak: options that depend on another option are now nested right below it.
+* Tweak: field titles, subtitles and descriptions were repositioned so each option is easier to scan.
+* Tweak: the PRO version links now point to each plugin's commercial page.
+* Note: no saved setting changed its name, so existing configurations keep working as before.
 
 # 5.2.6 - 2026-11-13
 * Fix: on the funnel checkout (FunnelKit) the Brazilian fields are back in the order used by the WooCommerce checkout.

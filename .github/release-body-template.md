@@ -1,7 +1,7 @@
 # Campos Checkout Brasileiro para WooCommerce
 
 * Contribuidores: LinkNacional, luizbills
-* Link para doações: [LinkNacional](https://www.linknacional.com.br/)
+* Link para doações: [LinkNacional](https://www.linknacional.com/)
 * Tags: cep, checkout, CPF, CNPJ, Brasil
 * Testado até: ${TESTED_UP}
 * Requer PHP: ${REQUIRES_PHP}
@@ -16,7 +16,7 @@ Complete Brazilian checkout fields designed specifically for **WooCommerce store
 
 This version includes **full compatibility with Shortcodes and Gutenberg themes**, allowing you to use the Brazilian checkout fields anywhere on your site with maximum flexibility.
 
-This [WordPress](https://www.linknacional.com.br/wordpress/) plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts.
+This [WordPress](https://www.linknacional.com/wordpress/) plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts.
 
 > **Note:** The shipping calculator features have moved to the [Shipping Simulator for WooCommerce](https://wordpress.org/plugins/shipping-simulator-for-woocommerce/) plugin.
 
