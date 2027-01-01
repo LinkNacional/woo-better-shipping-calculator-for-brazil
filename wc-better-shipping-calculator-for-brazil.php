@@ -8,17 +8,17 @@
  * registers the activation and deactivation functions, and defines a function
  * that starts the plugin.
  *
- * @link              https://linknacional.com.br
+ * @link              https://www.linknacional.com
  * @since             1.0.0
  * @package           WcBetterShippingCalculatorForBrazil
  *
  * @wordpress-plugin
  * Plugin Name:       Campos Checkout Brasileiro para WooCommerce
- * Plugin URI:        https://www.linknacional.com.br/wordpress
+ * Plugin URI:        https://www.linknacional.com/wordpress
  * Description:       Brazilian checkout fields (CPF/CNPJ, address number, neighborhood and phone) with automatic CEP address pre-filling for WooCommerce.
- * Version:           5.2.6
+ * Version:           5.2.7
  * Author:            Link Nacional
- * Author URI:        https://linknacional.com.br/
+ * Author URI:        https://www.linknacional.com/
  * Requires PHP:      8.2
  * Requires at least: 5.0
  * License:           GPLv2 or later
@@ -46,7 +46,7 @@ if (! defined('WPINC')) {
  */
 // Consts
 if (! defined('WC_BETTER_SHIPPING_CALCULATOR_FOR_BRAZIL_VERSION')) {
-    define('WC_BETTER_SHIPPING_CALCULATOR_FOR_BRAZIL_VERSION', '5.2.6');
+    define('WC_BETTER_SHIPPING_CALCULATOR_FOR_BRAZIL_VERSION', '5.2.7');
 }
 
 if (! defined('WC_BETTER_SHIPPING_CALCULATOR_FOR_BRAZIL_MIN_GIVE_VERSION')) {
@@ -80,10 +80,10 @@ if (! defined('WC_BETTER_SHIPPING_PRODUCT_QUANTITY')) {
 // Define se esta versão contém novas funcionalidades (true) ou apenas correções de bug (false).
 // Quando false, o notice de atualização não é exibido para usuários veteranos.
 //
-// 5.2.1, 5.2.2, 5.2.3, 5.2.4, 5.2.5 e 5.2.6 = false. A 5.2.2 traz recursos novos (máscara brasileira sem a
+// 5.2.1, 5.2.2, 5.2.3, 5.2.4, 5.2.5, 5.2.6 e 5.2.7 = false. A 5.2.2 traz recursos novos (máscara brasileira sem a
 // lib de DDI e a opção de ocultar o checkbox S/N), a 5.2.3 ajusta o placeholder e o
-// teclado do telefone e da 5.2.4 à 5.2.6 só correções (formato do telefone gravado e
-// checkout do FunnelKit) — ajustes
+// teclado do telefone e da 5.2.4 à 5.2.7 só correções (formato do telefone gravado,
+// checkout do FunnelKit e a opção de destaque do país) — ajustes
 // específicos demais para justificar o card. Ao
 // lançar uma versão com recursos de destaque, volte para true e atualize o card.
 if (! defined('WC_BETTER_SHIPPING_NEW_FEATURES')) {

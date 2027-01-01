@@ -5,7 +5,7 @@ Tags: cep, checkout, cpf, cnpj, brasil
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 5.2.6
+Stable tag: 5.2.7
 License: GPLv2 or later
 License URI: [https://www.gnu.org/licenses/gpl-2.0.html](https://www.gnu.org/licenses/gpl-2.0.html)
 
@@ -13,11 +13,11 @@ Brazilian checkout fields: CPF/CNPJ, address number, neighborhood and phone, wit
 
 == Description ==
 
-Complete [Brazilian checkout](https://www.linknacional.com.br/wordpress/woocommerce/checkout-brasileiro/) fields designed specifically for Brazilian Market on [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/) stores in Brazil, making it easier and significantly improving the data entry flow on the checkout pages.
+Complete [Brazilian checkout](https://www.linknacional.com/wordpress/woocommerce/checkout-brasileiro/) fields designed specifically for Brazilian Market on [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/) stores in Brazil, making it easier and significantly improving the data entry flow on the checkout pages.
 
 This version includes **full compatibility with Shortcodes and Gutenberg themes**, allowing you to use the Brazilian checkout fields anywhere on your site with maximum flexibility.
 
-This [WordPress](https://www.linknacional.com.br/wordpress/) plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts.
+This [WordPress](https://www.linknacional.com/wordpress/) plugin ensures faster address verification and cleaner form management, leading to a better user experience and fewer abandoned carts.
 
 > **Note:** The shipping calculator features have moved to a dedicated plugin: [Shipping Simulator for WooCommerce](/plugins/shipping-simulator-for-woocommerce/).
 
@@ -30,7 +30,7 @@ We have expanded the plugin capabilities to offer a full checkout solution for t
 This is a major update for store owners who need to issue invoices (Nota Fiscal). The plugin is now fully compatible with other payment's plugin for the data standards used by the **Brazilian Market on WooCommerce** plugin by Claudio Sanches.
 
 **Why is this important?**
-1.  **Bling & ERP Integration:** CPF, CNPJ and address data are saved with the standard meta keys (the same ones listed below), so this plugin is **fully compatible with Bling, Tiny** and other ERPs that integrate with [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/). You can issue invoices (NFe) without data errors.
+1.  **Bling & ERP Integration:** CPF, CNPJ and address data are saved with the standard meta keys (the same ones listed below), so this plugin is **fully compatible with Bling, Tiny** and other ERPs that integrate with [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/). You can issue invoices (NFe) without data errors.
 2.  **No double data entry:** the same value feeds the checkout, the order, the customer profile and the invoice app.
 
 ### Key Features & Improvements:
@@ -85,7 +85,7 @@ When you need help, please create a topic in the [Plugin Support Forum](https://
 
 == Installation ==
 
-1.  Access your [WordPress](https://www.linknacional.com.br/wordpress/) admin and go to **Plugins > Add New**.
+1.  Access your [WordPress](https://www.linknacional.com/wordpress/) admin and go to **Plugins > Add New**.
 2.  Search for "Brazilian Checkout Fields for WooCommerce".
 3.  Find the plugin, click "Install Now" and then "Activate".
 4.  Done! No additional configuration is needed, but we recommend visiting the plugin settings.
@@ -125,6 +125,10 @@ If you find any errors or have suggestions, please open an issue in our [GitHub 
 * [International Telephone Input](https://intl-tel-input.com/) - Phone number field with country code.
 
 == Changelog ==
+
+# 5.2.7 - 2026-11-26
+* New: "Country field highlight" option, enabled by default. With it turned off the Country field no longer jumps to the first position of the checkout — it follows the default WooCommerce order, which helps stores where the theme or FunnelKit already define the field order.
+* Fix: on the block checkout the Country field follows the option. The phone filter created a country entry holding only the phone field, so WooCommerce stopped inheriting the default order — the Country went to the top even with the highlight off.
 
 # 5.2.6 - 2026-11-13
 * Fix: on the funnel checkout (FunnelKit) the Brazilian fields are back in the order used by the WooCommerce checkout.

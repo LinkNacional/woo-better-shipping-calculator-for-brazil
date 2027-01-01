@@ -19,15 +19,15 @@ if (!defined('ABSPATH')) {
                 <a target="_blank" href=<?php echo esc_url('https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/'); ?>>
                     <b>•</b><?php echo esc_attr_e('Documentação', 'woo-better-shipping-calculator-for-brazil'); ?>
                 </a>
-                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com.br/wordpress/'); ?>>
+                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com/wordpress/'); ?>>
                     <b>•</b><?php echo esc_attr_e('Hosting', 'woo-better-shipping-calculator-for-brazil'); ?>
                 </a>
             </div>
             <div>
-                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com.br/wordpress/plugins/'); ?>>
+                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com/wordpress/plugins/'); ?>>
                     <b>•</b><?php echo esc_attr_e('WP Plugin', 'woo-better-shipping-calculator-for-brazil'); ?>
                 </a>
-                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com.br/wordpress/suporte/'); ?>>
+                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com/wordpress/suporte/'); ?>>
                     <b>•</b><?php echo esc_attr_e('Suporte WP', 'woo-better-shipping-calculator-for-brazil'); ?>
                 </a>
             </div>
@@ -46,7 +46,7 @@ if (!defined('ABSPATH')) {
                 </a>
             </div>
             <div class="WooBetterContactLinks">
-                <a href=<?php echo esc_url('https://www.linknacional.com.br/assets/whatsapp-grupo-wordpress'); ?> target="_blank">
+                <a href=<?php echo esc_url('https://www.linknacional.com/assets/whatsapp-grupo-wordpress'); ?> target="_blank">
                     <?php //phpcs:disable PluginCheck.CodeAnalysis.ImageFunctions.NonEnqueuedImage ?>
                     <img src="<?php echo esc_url($whatsapp); ?>" alt="Whatsapp Icon" class="WooBetterContactIcon">
                     <?php //phpcs:enable ?>
